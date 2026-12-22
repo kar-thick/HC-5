@@ -1,4 +1,4 @@
-Line: 1, Col: 1)name: HC-5 Android APK Build
+name: HC-5 Android APK Build
 
 on:
   workflow_dispatch:
